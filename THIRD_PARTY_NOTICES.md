@@ -23,7 +23,6 @@
 | `rag_web/static/vendor/marked-*.min.js` | marked（Markdown の表示） | MarkedJS・Christopher Jeffrey（[markedjs/marked](https://github.com/markedjs/marked)） | MIT（ファイルの先頭に表示あり） |
 | `rag_web/static/vendor/mermaid-*.min.js` | Mermaid（図の表示） | Knut Sveidqvist ほか（[mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)） | MIT（同じフォルダの `mermaid-*.LICENSE.txt`） |
 | `rag_web/static/vendor/purify-*.min.js` | DOMPurify（HTMLの無害化） | Cure53 ほか（[cure53/DOMPurify](https://github.com/cure53/DOMPurify)） | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) と [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/) の二重ライセンス（ファイルの先頭に表示あり） |
-| `docs/modify/` | セミナーのスライドの画像 | 各資料の権利者 | MIT の対象外。権利は元の資料の権利者にある |
 
 `docs_source/` と `docs/pg_data/` は、検索（RAG）の材料として各取得元から取り込み、Markdown に変換・統合したものである（変換の際に、構成やリンクを変えている場合がある）。取得の手順は `docs_sources.toml` と `scripts/fetch_docs.py` にある。
 

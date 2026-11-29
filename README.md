@@ -1007,4 +1007,4 @@ BM25索引とベクトル行列は `chunks` から作る。
 
 このリポジトリで Hide369 が作成した部分は [MIT License](LICENSE)（Copyright (c) 2026 Hide369）。
 
-他者の著作物（`docs_source/`・`docs/pg_data/` の各ドキュメント、`.agents/skills/` の Superpowers のスキル、`rag_web/static/vendor/` の JavaScript ライブラリ、`docs/modify/` のスライドの画像）は MIT License の対象外で、それぞれ元のライセンスに従う。一覧は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にある。
+他者の著作物（`docs_source/`・`docs/pg_data/` の各ドキュメント、`.agents/skills/` の Superpowers のスキル、`rag_web/static/vendor/` の JavaScript ライブラリ）は MIT License の対象外で、それぞれ元のライセンスに従う。一覧は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にある。
