@@ -205,6 +205,7 @@ x86_64機で集めた`.deb`は入らない。`dpkg --print-architecture` が `ar
 |症状|原因|対処|
 |---|---|---|
 |`半角/全角` キーを押しても何も起きない|英語配列扱い、またはキー割り当てが無い|`Super`+`Space`（ibus）/ `Ctrl`+`Space`（fcitx5）で切り替える。`mozc_tool --mode=config_dialog` でキーを割り当て直す|
+|再起動や操作の途中で英語入力に戻る|Mozc が新しい入力欄を英字から始める／入力ソースが英語へ切り替わる／ibusとfcitx5の取り合い|[vllm/gb10-japanese-input-persistent.md](vllm/gb10-japanese-input-persistent.md)|
 |再ログインしたのにIMEが出ない|`im-config` の選択が入っていない／ibusとfcitx5が両方入っている|`im-config -l` で確認し、`im-config -n <一つだけ>`、ログアウトして入り直す|
 |端末では打てるがVS Code / Chromeで打てない|WaylandでElectronがIMEを掴んでいない|[4節](#4-アプリごとのはまりどころ)のフラグ。駄目ならXWaylandで起動|
 |変換候補の窓が出ず、ローマ字がそのまま入る|アプリがIMEに繋がっていない|`fcitx5-diagnose`、または`GTK_IM_MODULE`の有無を切り替えて再ログイン|
